@@ -1,0 +1,73 @@
+import React from 'react';
+import { TrendingUp, Home, DollarSign, Target } from 'lucide-react';
+
+const SummaryCards = ({ properties }) => {
+  const totalListings = properties.length;
+  const avgPrice = Math.round(properties.reduce((acc, curr) => acc + curr.price, 0) / totalListings);
+  
+  // Calculate average price per m2
+  const totalM2 = properties.reduce((acc, curr) => acc + curr.area_m2, 0);
+  const avgPriceM2 = Math.round((avgPrice * totalListings) / totalM2);
+
+  const formatCurrency = (val) => new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN' }).format(val);
+
+  return (
+    <div className="grid-kpis">
+      <div className="glass-panel animate-fade-in" style={{ padding: '1.5rem', animationDelay: '0.1s' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+          <div>
+            <h4 className="subtitle">Propiedades Analizadas</h4>
+            <h2 style={{ fontSize: '2rem', marginTop: '0.5rem' }}>{totalListings}</h2>
+          </div>
+          <div style={{ padding: '0.75rem', backgroundColor: 'rgba(59, 130, 246, 0.1)', borderRadius: '12px' }}>
+            <Home color="var(--accent-blue)" size={24} />
+          </div>
+        </div>
+      </div>
+
+      <div className="glass-panel animate-fade-in" style={{ padding: '1.5rem', animationDelay: '0.2s' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+          <div>
+            <h4 className="subtitle">Precio Renta Promedio</h4>
+            <h2 className="text-gradient" style={{ fontSize: '2rem', marginTop: '0.5rem' }}>
+              {formatCurrency(avgPrice)}
+            </h2>
+          </div>
+          <div style={{ padding: '0.75rem', backgroundColor: 'rgba(251, 191, 36, 0.1)', borderRadius: '12px' }}>
+            <DollarSign color="var(--accent-gold)" size={24} />
+          </div>
+        </div>
+      </div>
+
+      <div className="glass-panel animate-fade-in" style={{ padding: '1.5rem', animationDelay: '0.3s' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+          <div>
+            <h4 className="subtitle">Rentabilidad Promedio ($/m²)</h4>
+            <h2 style={{ fontSize: '2rem', marginTop: '0.5rem' }}>
+              {formatCurrency(avgPriceM2)}
+            </h2>
+          </div>
+          <div style={{ padding: '0.75rem', backgroundColor: 'rgba(16, 185, 129, 0.1)', borderRadius: '12px' }}>
+            <TrendingUp color="var(--accent-neon)" size={24} />
+          </div>
+        </div>
+      </div>
+
+      <div className="glass-panel animate-fade-in" style={{ padding: '1.5rem', animationDelay: '0.4s' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+          <div>
+            <h4 className="subtitle">Oportunidades (Score &gt; 85)</h4>
+            <h2 style={{ fontSize: '2rem', marginTop: '0.5rem' }}>
+              {properties.filter(p => p.opportunity_score > 85).length}
+            </h2>
+          </div>
+          <div style={{ padding: '0.75rem', backgroundColor: 'rgba(239, 68, 68, 0.1)', borderRadius: '12px' }}>
+            <Target color="#ef4444" size={24} />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default SummaryCards;

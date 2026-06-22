@@ -1,0 +1,80 @@
+[
+  {
+    "id": "STG-001",
+    "title": "Casa en Montano Residencial",
+    "zone": "El Barro",
+    "price": 45000,
+    "area_m2": 200,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "type": "Casa",
+    "amenities": ["Área de lavado", "Cocina Equipada", "Jardín", "Lavandería", "Casa Club"],
+    "status": "available",
+    "opportunity_score": 85
+  },
+  {
+    "id": "STG-002",
+    "title": "Casa en Bosques de Las Misiones",
+    "zone": "Bosques de las Misiones",
+    "price": 47000,
+    "area_m2": 375,
+    "bedrooms": 3,
+    "bathrooms": 4,
+    "type": "Casa",
+    "amenities": ["Alberca climatizada", "Gimnasio", "Asadores", "Cancha multiusos", "Seguridad 24/7"],
+    "status": "available",
+    "opportunity_score": 92
+  },
+  {
+    "id": "STG-003",
+    "title": "Casa en Alamo Sur",
+    "zone": "Fraccionamiento Alamo Sur",
+    "price": 21000,
+    "area_m2": 200,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "type": "Casa",
+    "amenities": ["Alberca", "Fraccionamiento privado", "Parque central"],
+    "status": "available",
+    "opportunity_score": 78
+  },
+  {
+    "id": "STG-004",
+    "title": "Casa Amueblada Campestre",
+    "zone": "Campestre Santa Clara",
+    "price": 60000,
+    "area_m2": 320,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "type": "Casa",
+    "amenities": ["Amueblada", "Cochera 3 autos", "Patio muy grande", "Lavandería"],
+    "status": "available",
+    "opportunity_score": 88
+  },
+  {
+    "id": "STG-005",
+    "title": "Casa de Campo San Javier",
+    "zone": "San Javier",
+    "price": 110000,
+    "area_m2": 456,
+    "bedrooms": 3,
+    "bathrooms": 4,
+    "type": "Quinta",
+    "amenities": ["Alberca", "Palapa con asador", "Caballerizas", "Cancha", "Incluye mozo"],
+    "status": "available",
+    "opportunity_score": 90
+  },
+  {
+    "id": "STG-006",
+    "title": "Casa con Espacio Co-working",
+    "zone": "Santiago Centro",
+    "price": 40000,
+    "area_m2": 300,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "type": "Casa",
+    "amenities": ["Espacio de co-working", "Seguridad", "Estacionamiento"],
+    "status": "available",
+    "opportunity_score": 82
+  }
+]
