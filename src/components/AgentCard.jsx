@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Power, Terminal, Activity } from 'lucide-react';
+import { Power, Activity } from 'lucide-react';
 
 const AgentCard = ({ name, role, icon: Icon, color, initialStatus = 'idle' }) => {
   // Status can be 'idle', 'working', 'offline'
