@@ -6,7 +6,7 @@ const AgentCard = ({ name, role, icon: Icon, color, initialStatus = 'idle' }) =>
   const [status, setStatus] = useState(initialStatus);
 
   const toggleStatus = () => {
-    setStatus(prev => prev === 'offline' ? 'idle' : (prev === 'working' ? 'idle' : 'working'));
+    setStatus(prev => prev === 'idle' ? 'working' : 'idle');
   };
 
   const getStatusColor = () => {
