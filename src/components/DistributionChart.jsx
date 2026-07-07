@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import { ResponsiveContainer, ScatterChart, Scatter, XAxis, YAxis, CartesianGrid, Tooltip, ZAxis } from 'recharts';
 
 const CustomTooltip = ({ active, payload }) => {
@@ -21,10 +21,10 @@ const CustomTooltip = ({ active, payload }) => {
 
 const DistributionChart = ({ properties }) => {
   // Setup data for scatter: x = area, y = price, z = opportunity_score (bubble size)
-  const data = properties.map(p => ({
+  const data = useMemo(() => properties.map(p => ({
     ...p,
     z: p.opportunity_score
-  }));
+  })), [properties]);
 
   return (
     <div className="glass-panel animate-fade-in" style={{ padding: '1.5rem', animationDelay: '0.5s', height: '400px' }}>
