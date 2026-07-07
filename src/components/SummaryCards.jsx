@@ -1,13 +1,17 @@
 import React from 'react';
 import { TrendingUp, Home, DollarSign, Target } from 'lucide-react';
 
-const SummaryCards = ({ properties }) => {
+const SummaryCards = ({ properties = [] }) => {
   const totalListings = properties.length;
-  const avgPrice = Math.round(properties.reduce((acc, curr) => acc + curr.price, 0) / totalListings);
+  const avgPrice = totalListings > 0
+    ? Math.round(properties.reduce((acc, curr) => acc + curr.price, 0) / totalListings)
+    : 0;
   
   // Calculate average price per m2
   const totalM2 = properties.reduce((acc, curr) => acc + curr.area_m2, 0);
-  const avgPriceM2 = Math.round((avgPrice * totalListings) / totalM2);
+  const avgPriceM2 = totalM2 > 0
+    ? Math.round((avgPrice * totalListings) / totalM2)
+    : 0;
 
   const formatCurrency = (val) => new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN' }).format(val);
 
