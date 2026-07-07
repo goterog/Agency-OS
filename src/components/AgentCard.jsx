@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Power, Terminal, Activity } from 'lucide-react';
 
+// eslint-disable-next-line no-unused-vars
 const AgentCard = ({ name, role, icon: Icon, color, initialStatus = 'idle' }) => {
   // Status can be 'idle', 'working', 'offline'
   const [status, setStatus] = useState(initialStatus);
