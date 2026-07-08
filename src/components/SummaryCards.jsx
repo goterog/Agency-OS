@@ -1,13 +1,43 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import { TrendingUp, Home, DollarSign, Target } from 'lucide-react';
 
-const SummaryCards = ({ properties }) => {
+const SummaryCards = ({ properties = [] }) => {
   const totalListings = properties.length;
-  const avgPrice = Math.round(properties.reduce((acc, curr) => acc + curr.price, 0) / totalListings);
+  const avgPrice = totalListings > 0
+    ? Math.round(properties.reduce((acc, curr) => acc + curr.price, 0) / totalListings)
+    : 0;
   
   // Calculate average price per m2
   const totalM2 = properties.reduce((acc, curr) => acc + curr.area_m2, 0);
-  const avgPriceM2 = Math.round((avgPrice * totalListings) / totalM2);
+  const avgPriceM2 = totalM2 > 0
+    ? Math.round((avgPrice * totalListings) / totalM2)
+    : 0;
+const SummaryCards = ({ properties }) => {
+  const { totalListings, avgPrice, avgPriceM2, highOpportunityCount } = useMemo(() => {
+    let totalPrice = 0;
+    let totalM2 = 0;
+    let oppCount = 0;
+    const len = properties.length;
+
+    for (let i = 0; i < len; i++) {
+      const p = properties[i];
+      totalPrice += p.price;
+      totalM2 += p.area_m2;
+      if (p.opportunity_score > 85) {
+        oppCount++;
+      }
+    }
+
+    const calculatedAvgPrice = Math.round(totalPrice / len);
+    const calculatedAvgPriceM2 = Math.round((calculatedAvgPrice * len) / totalM2);
+
+    return {
+      totalListings: len,
+      avgPrice: calculatedAvgPrice,
+      avgPriceM2: calculatedAvgPriceM2,
+      highOpportunityCount: oppCount
+    };
+  }, [properties]);
 
   const formatCurrency = (val) => new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN' }).format(val);
 
@@ -58,7 +88,7 @@ const SummaryCards = ({ properties }) => {
           <div>
             <h4 className="subtitle">Oportunidades (Score &gt; 85)</h4>
             <h2 style={{ fontSize: '2rem', marginTop: '0.5rem' }}>
-              {properties.filter(p => p.opportunity_score > 85).length}
+              {highOpportunityCount}
             </h2>
           </div>
           <div style={{ padding: '0.75rem', backgroundColor: 'rgba(239, 68, 68, 0.1)', borderRadius: '12px' }}>
