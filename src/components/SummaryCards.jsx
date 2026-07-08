@@ -1,6 +1,17 @@
 import React, { useMemo } from 'react';
 import { TrendingUp, Home, DollarSign, Target } from 'lucide-react';
 
+const SummaryCards = ({ properties = [] }) => {
+  const totalListings = properties.length;
+  const avgPrice = totalListings > 0
+    ? Math.round(properties.reduce((acc, curr) => acc + curr.price, 0) / totalListings)
+    : 0;
+  
+  // Calculate average price per m2
+  const totalM2 = properties.reduce((acc, curr) => acc + curr.area_m2, 0);
+  const avgPriceM2 = totalM2 > 0
+    ? Math.round((avgPrice * totalListings) / totalM2)
+    : 0;
 const SummaryCards = ({ properties }) => {
   const { totalListings, avgPrice, avgPriceM2, highOpportunityCount } = useMemo(() => {
     let totalPrice = 0;
