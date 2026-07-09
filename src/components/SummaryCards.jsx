@@ -17,19 +17,7 @@ const KpiCard = ({ title, value, valueClassName, icon: Icon, iconColor, iconBgCo
   </div>
 );
 
-const SummaryCards = ({ properties }) => {
 const SummaryCards = ({ properties = [] }) => {
-  const totalListings = properties.length;
-  const avgPrice = totalListings > 0
-    ? Math.round(properties.reduce((acc, curr) => acc + curr.price, 0) / totalListings)
-    : 0;
-  
-  // Calculate average price per m2
-  const totalM2 = properties.reduce((acc, curr) => acc + curr.area_m2, 0);
-  const avgPriceM2 = totalM2 > 0
-    ? Math.round((avgPrice * totalListings) / totalM2)
-    : 0;
-const SummaryCards = ({ properties }) => {
   const { totalListings, avgPrice, avgPriceM2, highOpportunityCount } = useMemo(() => {
     let totalPrice = 0;
     let totalM2 = 0;
@@ -45,8 +33,8 @@ const SummaryCards = ({ properties }) => {
       }
     }
 
-    const calculatedAvgPrice = Math.round(totalPrice / len);
-    const calculatedAvgPriceM2 = Math.round((calculatedAvgPrice * len) / totalM2);
+    const calculatedAvgPrice = len > 0 ? Math.round(totalPrice / len) : 0;
+    const calculatedAvgPriceM2 = totalM2 > 0 ? Math.round((calculatedAvgPrice * len) / totalM2) : 0;
 
     return {
       totalListings: len,
@@ -93,59 +81,6 @@ const SummaryCards = ({ properties }) => {
         iconBgColor="rgba(239, 68, 68, 0.1)"
         animationDelay="0.4s"
       />
-      <div className="glass-panel animate-fade-in" style={{ padding: '1.5rem', animationDelay: '0.1s' }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
-          <div>
-            <h4 className="subtitle">Propiedades Analizadas</h4>
-            <h2 style={{ fontSize: '2rem', marginTop: '0.5rem' }}>{totalListings}</h2>
-          </div>
-          <div style={{ padding: '0.75rem', backgroundColor: 'rgba(59, 130, 246, 0.1)', borderRadius: '12px' }}>
-            <Home color="var(--accent-blue)" size={24} />
-          </div>
-        </div>
-      </div>
-
-      <div className="glass-panel animate-fade-in" style={{ padding: '1.5rem', animationDelay: '0.2s' }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
-          <div>
-            <h4 className="subtitle">Precio Renta Promedio</h4>
-            <h2 className="text-gradient" style={{ fontSize: '2rem', marginTop: '0.5rem' }}>
-              {formatCurrency(avgPrice)}
-            </h2>
-          </div>
-          <div style={{ padding: '0.75rem', backgroundColor: 'rgba(251, 191, 36, 0.1)', borderRadius: '12px' }}>
-            <DollarSign color="var(--accent-gold)" size={24} />
-          </div>
-        </div>
-      </div>
-
-      <div className="glass-panel animate-fade-in" style={{ padding: '1.5rem', animationDelay: '0.3s' }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
-          <div>
-            <h4 className="subtitle">Rentabilidad Promedio ($/m²)</h4>
-            <h2 style={{ fontSize: '2rem', marginTop: '0.5rem' }}>
-              {formatCurrency(avgPriceM2)}
-            </h2>
-          </div>
-          <div style={{ padding: '0.75rem', backgroundColor: 'rgba(16, 185, 129, 0.1)', borderRadius: '12px' }}>
-            <TrendingUp color="var(--accent-neon)" size={24} />
-          </div>
-        </div>
-      </div>
-
-      <div className="glass-panel animate-fade-in" style={{ padding: '1.5rem', animationDelay: '0.4s' }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
-          <div>
-            <h4 className="subtitle">Oportunidades (Score &gt; 85)</h4>
-            <h2 style={{ fontSize: '2rem', marginTop: '0.5rem' }}>
-              {highOpportunityCount}
-            </h2>
-          </div>
-          <div style={{ padding: '0.75rem', backgroundColor: 'rgba(239, 68, 68, 0.1)', borderRadius: '12px' }}>
-            <Target color="#ef4444" size={24} />
-          </div>
-        </div>
-      </div>
     </div>
   );
 };

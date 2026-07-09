@@ -157,6 +157,8 @@ h1, h2, h3, h4, h5 {
 
 .pulse-icon {
   animation: pulse 1.5s infinite;
+}
+
 .property-row:hover {
   background-color: rgba(255, 255, 255, 0.08) !important;
 }
