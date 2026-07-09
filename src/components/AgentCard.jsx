@@ -95,16 +95,6 @@ const AgentCard = ({ name, role, icon: Icon, color, initialStatus = 'idle' }) =>
         )}
       </div>
 
-      <style dangerouslySetInnerHTML={{__html: `
-        @keyframes pulse {
-          0% { opacity: 0.5; transform: scale(0.95); }
-          50% { opacity: 1; transform: scale(1.05); }
-          100% { opacity: 0.5; transform: scale(0.95); }
-        }
-        .pulse-icon {
-          animation: pulse 1.5s infinite;
-        }
-      `}} />
     </div>
   );
 };
