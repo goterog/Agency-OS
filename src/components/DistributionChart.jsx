@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import { ResponsiveContainer, ScatterChart, Scatter, XAxis, YAxis, CartesianGrid, Tooltip, ZAxis, Legend } from 'recharts';
 
 const CustomTooltip = ({ active, payload }) => {
@@ -48,10 +48,12 @@ const categoryColors = {
 
 const DistributionChart = ({ properties }) => {
   // Setup data for scatter: x = area, y = price, z = opportunity_score (bubble size)
-  const data = properties.map(p => ({
+  const data = useMemo(() => properties.map(p => ({
     ...p,
     z: p.opportunity_score
-  }));
+  })), [properties]);
+
+  const hasCategories = useMemo(() => properties.some(p => p.type), [properties]);
 
   const casaData = data.filter(p => p.type === 'Casa');
   const deptoData = data.filter(p => p.type === 'Departamento');
@@ -72,10 +74,16 @@ const DistributionChart = ({ properties }) => {
             <Tooltip cursor={{ strokeDasharray: '3 3' }} content={<CustomTooltip />} />
             <Legend verticalAlign="top" height={36} wrapperStyle={{ fontSize: '11px', color: 'var(--text-secondary)' }} />
             
-            <Scatter name="Casa" data={casaData} fill={categoryColors['Casa']} fillOpacity={0.75} />
-            <Scatter name="Departamento" data={deptoData} fill={categoryColors['Departamento']} fillOpacity={0.75} />
-            <Scatter name="Terreno" data={terrenoData} fill={categoryColors['Terreno']} fillOpacity={0.75} />
-            <Scatter name="Comercial" data={comercialData} fill={categoryColors['Comercial']} fillOpacity={0.75} />
+            {hasCategories ? (
+              <>
+                <Scatter name="Casa" data={casaData} fill={categoryColors['Casa']} fillOpacity={0.75} />
+                <Scatter name="Departamento" data={deptoData} fill={categoryColors['Departamento']} fillOpacity={0.75} />
+                <Scatter name="Terreno" data={terrenoData} fill={categoryColors['Terreno']} fillOpacity={0.75} />
+                <Scatter name="Comercial" data={comercialData} fill={categoryColors['Comercial']} fillOpacity={0.75} />
+              </>
+            ) : (
+              <Scatter name="Propiedades" data={data} fill="#3b82f6" fillOpacity={0.75} />
+            )}
           </ScatterChart>
         </ResponsiveContainer>
       </div>

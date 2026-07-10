@@ -30,7 +30,6 @@ const MarketGrid = ({ properties, discardedIds = [], onDiscard, showAll, setShow
           </button>
         )}
       </div>
-      
       <div className="properties-grid">
         {visibleProperties.map(property => {
           const isDiscarded = discardedIds.includes(property.id);
