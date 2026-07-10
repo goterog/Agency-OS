@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import MainLayout from './layouts/MainLayout';
 import MarketIntel from './pages/MarketIntel';
 import AgentsManager from './pages/AgentsManager';
+import DataHistory from './pages/DataHistory';
 
 function App() {
   return (
@@ -13,6 +14,8 @@ function App() {
           <Route index element={<MarketIntel />} />
           {/* Agents Route */}
           <Route path="agents" element={<AgentsManager />} />
+          {/* History Route */}
+          <Route path="history/:date" element={<DataHistory />} />
         </Route>
       </Routes>
     </BrowserRouter>
@@ -20,3 +23,4 @@ function App() {
 }
 
 export default App;
+

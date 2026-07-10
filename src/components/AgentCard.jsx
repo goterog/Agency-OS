@@ -1,22 +1,16 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Power, Terminal, Activity } from 'lucide-react';
 
-const AgentCard = ({ name, role, icon: Icon, color, initialStatus = 'idle' }) => {
-  // Status can be 'idle', 'working', 'offline'
-  const [status, setStatus] = useState(initialStatus);
-
-  const toggleStatus = () => {
-    setStatus(prev => prev === 'offline' ? 'idle' : (prev === 'working' ? 'idle' : 'working'));
-  };
-
+const AgentCard = ({ name, role, icon: Icon, color, status = 'idle', version = '1.0.0', onActivate }) => {
+  
   const getStatusColor = () => {
     if (status === 'working') return 'var(--accent-neon)';
     if (status === 'idle') return 'var(--accent-gold)';
-    return '#ef4444'; // Red for offline
+    return '#ef4444'; // Desconectado (offline)
   };
 
   const getStatusText = () => {
-    if (status === 'working') return 'Analizando Dataset...';
+    if (status === 'working') return 'Ejecutando Tarea...';
     if (status === 'idle') return 'En Espera (Standby)';
     return 'Desconectado';
   };
@@ -52,19 +46,21 @@ const AgentCard = ({ name, role, icon: Icon, color, initialStatus = 'idle' }) =>
         </div>
         
         <button 
-          onClick={toggleStatus}
+          onClick={status === 'idle' ? onActivate : undefined}
+          disabled={status === 'working'}
           style={{ 
             background: 'transparent',
             border: `1px solid ${getStatusColor()}40`,
             borderRadius: '50%',
             width: '40px', height: '40px',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
-            cursor: 'pointer',
+            cursor: status === 'working' ? 'not-allowed' : 'pointer',
             color: getStatusColor(),
             transition: 'all 0.2s ease',
-            boxShadow: status === 'working' ? `0 0 15px ${getStatusColor()}33` : 'none'
+            boxShadow: status === 'working' ? `0 0 15px ${getStatusColor()}33` : 'none',
+            opacity: status === 'working' ? 0.7 : 1
           }}
-          title={status === 'offline' ? 'Activar Agente' : 'Cambiar Estado'}
+          title={status === 'idle' ? 'Activar Agente' : 'Agente en ejecución'}
         >
           <Power size={18} />
         </button>
@@ -84,12 +80,17 @@ const AgentCard = ({ name, role, icon: Icon, color, initialStatus = 'idle' }) =>
             <Activity size={14} className={status === 'working' ? 'pulse-icon' : ''} />
             {getStatusText()}
           </span>
-          <span>v2.4.1</span>
+          <span>v{version}</span>
         </div>
-        {status === 'working' && (
+        {status === 'working' ? (
           <div style={{ borderTop: '1px solid rgba(255,255,255,0.05)', paddingTop: '0.5rem', marginTop: '0.5rem' }}>
             <span style={{ color: 'var(--accent-blue)' }}>&gt;</span> Ejecutando ciclo de evaluación...<br/>
-            <span style={{ color: 'var(--accent-blue)' }}>&gt;</span> 12 nuevos eventos detectados.
+            <span style={{ color: 'var(--accent-blue)' }}>&gt;</span> Escuchando logs del sistema.
+          </div>
+        ) : (
+          <div style={{ borderTop: '1px solid rgba(255,255,255,0.05)', paddingTop: '0.5rem', marginTop: '0.5rem', color: 'rgba(255,255,255,0.3)' }}>
+            <span style={{ color: 'rgba(255,255,255,0.2)' }}>&gt;</span> Agente en standby.<br/>
+            <span style={{ color: 'rgba(255,255,255,0.2)' }}>&gt;</span> Presiona el botón de encendido para activar.
           </div>
         )}
       </div>
