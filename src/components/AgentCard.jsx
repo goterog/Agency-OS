@@ -1,32 +1,45 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Power, Activity } from 'lucide-react';
 
-// eslint-disable-next-line no-unused-vars
-const AgentCard = ({ name, role, icon: Icon, color, initialStatus = 'idle' }) => {
-  // Status can be 'idle', 'working', 'offline'
-  const [status, setStatus] = useState(initialStatus);
+const AgentCard = ({ name, role, icon: Icon, color, status, initialStatus = 'idle', version = '2.4.1', onActivate }) => {
+  const [localStatus, setLocalStatus] = useState(initialStatus || status || 'idle');
 
-  const toggleStatus = () => {
-    setStatus(prev => prev === 'idle' ? 'working' : 'idle');
-  };
+  useEffect(() => {
+    if (status !== undefined) {
+      setLocalStatus(status);
+    }
+  }, [status]);
 
   const getStatusColor = () => {
-    if (status === 'working') return 'var(--accent-neon)';
-    if (status === 'idle') return 'var(--accent-gold)';
-    return '#ef4444'; // Red for offline
+    if (localStatus === 'working') return 'var(--accent-neon)';
+    if (localStatus === 'idle') return 'var(--accent-gold)';
+    return '#ef4444'; // Desconectado (offline)
   };
 
   const getStatusText = () => {
-    if (status === 'working') return 'Analizando Dataset...';
-    if (status === 'idle') return 'En Espera (Standby)';
+    if (localStatus === 'working') return 'Analizando Dataset...';
+    if (localStatus === 'idle') return 'En Espera (Standby)';
     return 'Desconectado';
+  };
+
+  const handleToggle = () => {
+    if (onActivate) {
+      if (localStatus === 'idle') {
+        onActivate();
+      }
+    } else {
+      setLocalStatus(prev => {
+        if (prev === 'offline') return 'idle';
+        return prev === 'idle' ? 'working' : 'idle';
+      });
+    }
   };
 
   return (
     <div className="glass-panel animate-fade-in" style={{ padding: '1.5rem', position: 'relative', overflow: 'hidden' }}>
       
       {/* Background glow when working */}
-      {status === 'working' && (
+      {localStatus === 'working' && (
         <div style={{
           position: 'absolute', top: '-50px', right: '-50px',
           width: '150px', height: '150px',
@@ -53,19 +66,21 @@ const AgentCard = ({ name, role, icon: Icon, color, initialStatus = 'idle' }) =>
         </div>
         
         <button 
-          onClick={toggleStatus}
+          onClick={handleToggle}
+          disabled={onActivate && localStatus === 'working'}
           style={{ 
             background: 'transparent',
             border: `1px solid ${getStatusColor()}40`,
             borderRadius: '50%',
             width: '40px', height: '40px',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
-            cursor: 'pointer',
+            cursor: (onActivate && localStatus === 'working') ? 'not-allowed' : 'pointer',
             color: getStatusColor(),
             transition: 'all 0.2s ease',
-            boxShadow: status === 'working' ? `0 0 15px ${getStatusColor()}33` : 'none'
+            boxShadow: localStatus === 'working' ? `0 0 15px ${getStatusColor()}33` : 'none',
+            opacity: (onActivate && localStatus === 'working') ? 0.7 : 1
           }}
-          title={status === 'offline' ? 'Activar Agente' : 'Cambiar Estado'}
+          title={localStatus === 'offline' ? 'Activar Agente' : 'Cambiar Estado'}
         >
           <Power size={18} />
         </button>
@@ -82,15 +97,20 @@ const AgentCard = ({ name, role, icon: Icon, color, initialStatus = 'idle' }) =>
       }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.5rem' }}>
           <span style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: getStatusColor() }}>
-            <Activity size={14} className={status === 'working' ? 'pulse-icon' : ''} />
+            <Activity size={14} className={localStatus === 'working' ? 'pulse-icon' : ''} />
             {getStatusText()}
           </span>
-          <span>v2.4.1</span>
+          <span>v{version}</span>
         </div>
-        {status === 'working' && (
+        {localStatus === 'working' ? (
           <div style={{ borderTop: '1px solid rgba(255,255,255,0.05)', paddingTop: '0.5rem', marginTop: '0.5rem' }}>
             <span style={{ color: 'var(--accent-blue)' }}>&gt;</span> Ejecutando ciclo de evaluación...<br/>
-            <span style={{ color: 'var(--accent-blue)' }}>&gt;</span> 12 nuevos eventos detectados.
+            <span style={{ color: 'var(--accent-blue)' }}>&gt;</span> Escuchando logs del sistema.
+          </div>
+        ) : (
+          <div style={{ borderTop: '1px solid rgba(255,255,255,0.05)', paddingTop: '0.5rem', marginTop: '0.5rem', color: 'rgba(255,255,255,0.3)' }}>
+            <span style={{ color: 'rgba(255,255,255,0.2)' }}>&gt;</span> Agente en standby.<br/>
+            <span style={{ color: 'rgba(255,255,255,0.2)' }}>&gt;</span> Presiona el botón de encendido para activar.
           </div>
         )}
       </div>

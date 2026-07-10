@@ -1,0 +1,830 @@
+[
+  {
+    "id": "STG-LM-40",
+    "title": "Lote / Terreno en Renta en Granja Postal",
+    "zone": "Granja Postal, Monterrey, Nuevo León",
+    "price": 17500,
+    "area_m2": 330,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 85,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-a7008978fdfe-a3fb-19e6f8e-9b20-799b",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-1",
+    "title": "Lote / Terreno en Renta en San Pedro El Álamo",
+    "zone": "San Pedro El Álamo, Santiago, Nuevo León",
+    "price": 20000,
+    "area_m2": 1059,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Realty World Viva"
+    ],
+    "status": "available",
+    "opportunity_score": 85,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-40ed61eca790-b324-19e6254-9c93-78de",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-7",
+    "title": "Lote / Terreno en Renta en Santiago",
+    "zone": "Santiago, Nuevo León",
+    "price": 20000,
+    "area_m2": 578,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Ivettrdzmendoza"
+    ],
+    "status": "available",
+    "opportunity_score": 85,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-462340ba89d5-ff63-194fd06-a2bc-79e8",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-24",
+    "title": "Tienda / Local Comercial en Renta en Villa Rosario",
+    "zone": "Villa Rosario, Santiago, Nuevo León",
+    "price": 23250,
+    "area_m2": 75,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 70,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-8a971847c4bb-67a0-19e9096-918f-7407",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-21",
+    "title": "Tienda / Local Comercial en Renta en Condado de Asturias",
+    "zone": "Condado de Asturias, Santiago, Nuevo León",
+    "price": 24619,
+    "area_m2": 65,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 70,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-4ecaed11094f-ac27-19eddc8-a5ee-748c",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-6",
+    "title": "Lote / Terreno en Renta en El Barrial",
+    "zone": "El Barrial, Santiago, Nuevo León",
+    "price": 25000,
+    "area_m2": 2400,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "JULIÁN BIENES RAÍCES"
+    ],
+    "status": "available",
+    "opportunity_score": 75,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-6665dcae223a-b8fc-19d25d0-a90b-7897",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-36",
+    "title": "Oficina en Renta en Valle de Santiago",
+    "zone": "Valle de Santiago, Monterrey, Nuevo León",
+    "price": 25500,
+    "area_m2": 85,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Terraquio Inmobiliaria"
+    ],
+    "status": "available",
+    "opportunity_score": 60,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-c5f44977097d-d4b8-19d25ba-8313-7c50",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-41",
+    "title": "Local en Centro Comercial en Renta en Sierra Ventana",
+    "zone": "Sierra Ventana, Monterrey, Nuevo León",
+    "price": 27000,
+    "area_m2": 225,
+    "bedrooms": 0,
+    "bathrooms": 2,
+    "type": "Comercial",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 70,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-bbf57ff5b265-7382-19e4188-b0cf-77df",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-25",
+    "title": "Tienda / Local Comercial en Renta en Condado de Asturias",
+    "zone": "Condado de Asturias, Santiago, Nuevo León",
+    "price": 29250,
+    "area_m2": 65,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 60,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-9ddc6cbf9fc3-ac15-19db58c-b761-7606",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-39",
+    "title": "Tienda / Local Comercial en Renta en El Barro",
+    "zone": "El Barro, Monterrey, Nuevo León",
+    "price": 29805,
+    "area_m2": 45,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 60,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-45bb38eacf45-8f82-19d41db-a6f6-73ed",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-2",
+    "title": "Lote / Terreno en Renta en Arturo Cavazos",
+    "zone": "Arturo Cavazos, Santiago, Nuevo León",
+    "price": 30000,
+    "area_m2": 2800,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 75,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-bd16a1a0eccb-b135-1992c79-ad46-7aef",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-37",
+    "title": "Nave Industrial / Bodega en Renta en Topo Chico",
+    "zone": "Topo Chico, Monterrey, Nuevo León",
+    "price": 30000,
+    "area_m2": 300,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 70,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-fc35ff1c23af-3759-530ef08c-96fb-3d02",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-11",
+    "title": "Lote / Terreno en Renta en San Jorge",
+    "zone": "San Jorge, Santiago, Nuevo León",
+    "price": 31000,
+    "area_m2": 0,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 60,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-40bff02f027f-741b-1931663-951b-7498",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-23",
+    "title": "Tienda / Local Comercial en Renta en Condado de Asturias",
+    "zone": "Condado de Asturias, Santiago, Nuevo León",
+    "price": 31622,
+    "area_m2": 65,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 60,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-2e83d5d1b88-81ca-19eddc8-bc91-7624",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-5",
+    "title": "Lote / Terreno en Renta en Los Rodriguez",
+    "zone": "Los Rodriguez, Santiago, Nuevo León",
+    "price": 32000,
+    "area_m2": 1250,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "ROI BIENES RAICES"
+    ],
+    "status": "available",
+    "opportunity_score": 75,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-4f4b6f7d1d71-2be7-6b754b81-971f-3f79",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-0",
+    "title": "Lote / Terreno en Renta en Piedra de Fierro",
+    "zone": "Piedra de Fierro, Santiago, Nuevo León",
+    "price": 35000,
+    "area_m2": 1178,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Realty World Viva"
+    ],
+    "status": "available",
+    "opportunity_score": 75,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-ef9822021003-912-19e642c-9989-7987",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-13",
+    "title": "Lote / Terreno en Renta en Piedra de Fierro",
+    "zone": "Piedra de Fierro, Santiago, Nuevo León",
+    "price": 35000,
+    "area_m2": 1600,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 75,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-c407646b9fb5-9857-19392ce-b3b0-759d",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-19",
+    "title": "Lote / Terreno en Renta en El Barrial",
+    "zone": "El Barrial, Santiago, Nuevo León",
+    "price": 35000,
+    "area_m2": 3000,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "MarcosDieck Inmuebles"
+    ],
+    "status": "available",
+    "opportunity_score": 75,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-ced438c5ef82-1095-19bf5f0-9c4b-7878",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-29",
+    "title": "Departamento en Renta en El Cerrito",
+    "zone": "El Cerrito, Santiago, Nuevo León",
+    "price": 35000,
+    "area_m2": 120,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Departamento",
+    "amenities": [
+      "Térreo Inmuebles"
+    ],
+    "status": "available",
+    "opportunity_score": 60,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-8e1f3a641193-296f-19e4d8a-a2cc-7d56",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-44",
+    "title": "Tienda / Local Comercial en Renta en El Barro",
+    "zone": "El Barro, Monterrey, Nuevo León",
+    "price": 38012,
+    "area_m2": 45,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 60,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-50b65f9e25e3-b89-19d41dd-932b-74cf",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-8",
+    "title": "Lote / Terreno en Renta en Las Misiones",
+    "zone": "Las Misiones, Santiago, Nuevo León",
+    "price": 40000,
+    "area_m2": 830,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Move Inc"
+    ],
+    "status": "available",
+    "opportunity_score": 65,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-c8d93212ae7e-2dbd-19d7b43-ba66-7a98",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-10",
+    "title": "Lote / Terreno en Renta en Cieneguilla",
+    "zone": "Cieneguilla, Santiago, Nuevo León",
+    "price": 40000,
+    "area_m2": 580,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 65,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-557dd39c93d6-27ad-195bbf8-958b-7b10",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-15",
+    "title": "Lote / Terreno en Renta en Los Rodriguez",
+    "zone": "Los Rodriguez, Santiago, Nuevo León",
+    "price": 45000,
+    "area_m2": 1340,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 65,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-2a0649aef28a-a642-19e2e85-a647-76a2",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-9",
+    "title": "Lote / Terreno en Renta en El Cerrito",
+    "zone": "El Cerrito, Santiago, Nuevo León",
+    "price": 55000,
+    "area_m2": 10000,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 65,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-27efa5ee2ff5-2f8c-1954532-9f47-7327",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-32",
+    "title": "Oficina en Renta en Valle de Santiago",
+    "zone": "Valle de Santiago, Monterrey, Nuevo León",
+    "price": 58200,
+    "area_m2": 85,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Terraquio Inmobiliaria"
+    ],
+    "status": "available",
+    "opportunity_score": 50,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-d0c44ee24823-930c-19d25bb-9866-7162",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-18",
+    "title": "Tienda / Local Comercial en Renta en Santa Rosalía",
+    "zone": "Santa Rosalía, Santiago, Nuevo León",
+    "price": 66400,
+    "area_m2": 211,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "hh | Luxury Real Estate"
+    ],
+    "status": "available",
+    "opportunity_score": 50,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-c30c8d3e12ae-b0c4-1959817-9143-73b0",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-3",
+    "title": "Lote / Terreno en Renta en Piedra de Fierro",
+    "zone": "Piedra de Fierro, Santiago, Nuevo León",
+    "price": 70000,
+    "area_m2": 4488,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 65,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-4af641ab301a-6c5e-199f537-8874-7d3a",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-31",
+    "title": "Nave Industrial / Bodega en Renta en Lázaro Cárdenas",
+    "zone": "Lázaro Cárdenas, General Escobedo, Nuevo León",
+    "price": 70000,
+    "area_m2": 1000,
+    "bedrooms": 0,
+    "bathrooms": 1,
+    "type": "Comercial",
+    "amenities": [
+      "Realty World Viva"
+    ],
+    "status": "available",
+    "opportunity_score": 65,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-301068a70afb-7a18-19e63f3-911f-79ca",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-4",
+    "title": "Lote / Terreno en Renta en San Pedro El Álamo",
+    "zone": "San Pedro El Álamo, Santiago, Nuevo León",
+    "price": 75460,
+    "area_m2": 49,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "ARGOS BIENES RAÍCES"
+    ],
+    "status": "available",
+    "opportunity_score": 50,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-2962044971fa-c382-19d7bd0-8e55-79e0",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-30",
+    "title": "Nave Industrial / Bodega en Renta en Lázaro Cárdenas",
+    "zone": "Lázaro Cárdenas, General Escobedo, Nuevo León",
+    "price": 80000,
+    "area_m2": 1000,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Dezco Inmuebles"
+    ],
+    "status": "available",
+    "opportunity_score": 60,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-b9f3dd6e830d-8bfe-19db844-93a4-7693",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-20",
+    "title": "Local en Centro Comercial en Renta en Los Rodriguez",
+    "zone": "Los Rodriguez, Santiago, Nuevo León",
+    "price": 81834,
+    "area_m2": 0,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "MarcosDieck Inmuebles"
+    ],
+    "status": "available",
+    "opportunity_score": 50,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-3a94cbb44c32-73ab-19bf5ef-a461-79ef",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-17",
+    "title": "Lote / Terreno en Renta en Los Rodriguez",
+    "zone": "Los Rodriguez, Santiago, Nuevo León",
+    "price": 85000,
+    "area_m2": 5210,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 65,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-5f05e785cf0d-663-19d7c57-b6b0-780e",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-27",
+    "title": "Lote / Terreno en Renta en Arturo Cavazos",
+    "zone": "Arturo Cavazos, Santiago, Nuevo León",
+    "price": 85000,
+    "area_m2": 2500,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 65,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-ce539b5d15be-d541-d89850ff-861f-39db",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-16",
+    "title": "Local en Centro Comercial en Renta en Condado de Asturias",
+    "zone": "Condado de Asturias, Santiago, Nuevo León",
+    "price": 89000,
+    "area_m2": 238,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "MarcosDieck Inmuebles"
+    ],
+    "status": "available",
+    "opportunity_score": 50,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-4254fced7428-8b55-19e416e-9d5a-7612",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-12",
+    "title": "Tienda / Local Comercial en Renta en Huajuquito",
+    "zone": "Huajuquito, Santiago, Nuevo León",
+    "price": 102000,
+    "area_m2": 873,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 60,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-8cf75887d7f7-351a-19714b2-a8cc-7819",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-35",
+    "title": "Local en Centro Comercial en Renta en Valle de Santiago",
+    "zone": "Valle de Santiago, Monterrey, Nuevo León",
+    "price": 103500,
+    "area_m2": 345,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Terraquio Inmobiliaria"
+    ],
+    "status": "available",
+    "opportunity_score": 50,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-b93413775b7e-b423-19d25bb-995f-7f0b",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-43",
+    "title": "Oficina en Renta en Centro",
+    "zone": "Centro, Monterrey, Nuevo León",
+    "price": 110000,
+    "area_m2": 300,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 50,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-799f09cb333f-613f-19d1db2-b877-7532",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-34",
+    "title": "Oficina en Renta en Valle de Santiago",
+    "zone": "Valle de Santiago, Monterrey, Nuevo León",
+    "price": 114000,
+    "area_m2": 85,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Terraquio Inmobiliaria"
+    ],
+    "status": "available",
+    "opportunity_score": 50,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-80a86810f37b-7916-19d25bb-86c8-7f39",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-42",
+    "title": "Lote Comercial en Renta en El Uro",
+    "zone": "El Uro, Monterrey, Nuevo León",
+    "price": 120000,
+    "area_m2": 3,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "hh | Luxury Real Estate"
+    ],
+    "status": "available",
+    "opportunity_score": 50,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-d917a0f3b93c-ed1d-196bc1f-b8d9-79ad",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-38",
+    "title": "Oficina en Renta en Mirador",
+    "zone": "Mirador, Monterrey, Nuevo León",
+    "price": 132000,
+    "area_m2": 85,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Terraquio Inmobiliaria"
+    ],
+    "status": "available",
+    "opportunity_score": 50,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-fdb483c85d42-1c6e-19d25bc-8118-7b0e",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-28",
+    "title": "Lote / Terreno en Renta en Condado de Asturias",
+    "zone": "Condado de Asturias, Santiago, Nuevo León",
+    "price": 146165,
+    "area_m2": 4715,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 65,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-c5e2951f83eb-438a-195ef1f-8d79-706a",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-33",
+    "title": "Oficina en Renta en Valle de Santiago",
+    "zone": "Valle de Santiago, Monterrey, Nuevo León",
+    "price": 147000,
+    "area_m2": 85,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Comercial",
+    "amenities": [
+      "Terraquio Inmobiliaria"
+    ],
+    "status": "available",
+    "opportunity_score": 50,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-7bb1cbb1bbc1-da5a-19d25ba-9698-7eb6",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-14",
+    "title": "Lote Comercial en Renta en El Cercado Centro",
+    "zone": "El Cercado Centro, Santiago, Nuevo León",
+    "price": 182000,
+    "area_m2": 0,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 50,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-aba9979e15f2-5e2e-68f8d23f-b20b-3b1a",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-45",
+    "title": "Lote / Terreno en Renta en Ferrocarrilera",
+    "zone": "Ferrocarrilera, Monterrey, Nuevo León",
+    "price": 220000,
+    "area_m2": 4000,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "ROI BIENES RAICES"
+    ],
+    "status": "available",
+    "opportunity_score": 65,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-9912f36cf539-9124-14e0b9bc-b658-3f16",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-26",
+    "title": "Lote / Terreno en Renta en Condado de Asturias",
+    "zone": "Condado de Asturias, Santiago, Nuevo León",
+    "price": 222889,
+    "area_m2": 16,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Publicación Directa"
+    ],
+    "status": "available",
+    "opportunity_score": 50,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-d75962598157-f7ae-19a9a3c-8494-7f79",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  },
+  {
+    "id": "STG-LM-22",
+    "title": "Lote / Terreno en Renta en Condado de Asturias",
+    "zone": "Condado de Asturias, Santiago, Nuevo León",
+    "price": 3800000,
+    "area_m2": 382,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "type": "Terreno",
+    "amenities": [
+      "Move Inc"
+    ],
+    "status": "available",
+    "opportunity_score": 50,
+    "link": "https://www.lamudi.com.mx/detalle/41032-73-b67ffc1eb117-2cbc-19d7c62-a090-7f5d",
+    "phone": "Sin teléfono",
+    "source": "Lamudi"
+  }
+]
