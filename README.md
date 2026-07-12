@@ -1,30 +1,96 @@
 # Agency OS (Sistema Operativo Inmobiliario)
 
-Un sistema operativo "Playground" para agencias inmobiliarias impulsado por Inteligencia Artificial estructurada. Este proyecto fue iniciado iterativamente probando capacidades agenticas.
+Un sistema operativo "Playground" para agencias inmobiliarias impulsado por Inteligencia Artificial estructurada. Este proyecto fue iniciado iterativamente probando capacidades agenticas para el análisis del mercado inmobiliario y automatización de flujos de trabajo.
 
-## 🚀 Módulos Actuales
+---
 
-- **Market Intel (Inteligencia de Mercado - `/`):**
-  Un dashboard dinámico (Vite + React) que consume un dataset (`properties.json`) extraído mediante Web Scraping (Browser Subagent). Visualiza distribución de inventario de propiedades (ej. Santiago, N.L.), precio por metro cuadrado y *Opportunity Score*.
-  
-- **Centro de Control de Agentes (`/agents`):**
-  Módulo de interfaz gráfica para el despliegue y encendido de empleados IA delegados (Agentes). Los agentes actualmente en el panel representan la visión futura operativa B2B.
+## 🛠️ Requisitos Previos
 
-## 🛠️ Stack Tecnológico
-- Vite + React Server
-- React Router DOM (Single Page Application architecture)
-- CSS (Diseño *Dark Analytics Premium* con Glassmorphism)
-- Recharts (Gráficos analíticos)
-- Lucide React (Íconos)
+Antes de ejecutar el proyecto, asegúrate de tener instalado:
+* **Node.js** (versión 18.0 o superior recomendada)
+* **npm** (incluido con Node.js)
 
-## 🔜 Siguientes Pasos (Roadmap de Expansión)
+---
 
-1. **Desacople de Backend:**
-   Instalar un servidor con `Express.js` o integrar una base de datos (Supabase/Firebase) para manejar estado real en la nube, alejándonos del JSON estático local.
-   
-2. **Materialización de los Agentes Delegados:**
-   - Construir el ejecutable real de **Hunter AE-1** usando librerías como Puppeteer para que, al apretar el botón en el dashboard, la IA rastree páginas reales.
-   - Construir la arquitectura back-end del agente **Comms Lead-Bot**, conectando el dashboard mediante Webhooks a la API oficial de WhatsApp.
+## 🚀 Guía de Inicio Rápido
 
-3. **Sistema de Autenticación B2B:**
-   Restringir el "Agency OS" detrás de un inicio de sesión seguro para el director de la agencia.
+Sigue estos pasos para instalar y correr el proyecto localmente:
+
+### 1. Instalar Dependencias
+Desde la raíz del proyecto, ejecuta:
+```bash
+npm install
+```
+
+### 2. Ejecutar Servidor de Desarrollo
+Para iniciar la aplicación en modo desarrollo con recarga rápida en caliente (HMR):
+```bash
+npm run dev
+```
+Por defecto, Vite levantará el servidor en [http://localhost:5173](http://localhost:5173). Abre este enlace en tu navegador.
+
+### 3. Construir para Producción
+Si deseas empaquetar la aplicación optimizada para producción:
+```bash
+npm run build
+```
+Los archivos de distribución optimizados se generarán en la carpeta `dist/`.
+
+### 4. Vista Previa del Build de Producción
+Para levantar un servidor local que sirva los archivos compilados en `dist/` (útil para validar el build antes de desplegar):
+```bash
+npm run preview
+```
+
+---
+
+## 📂 Módulos del Sistema
+
+### 1. Market Intel (Inteligencia de Mercado - `/`)
+Este módulo sirve como el centro analítico principal del inventario de propiedades disponibles.
+* **Funcionamiento:** Lee datos estructurados en formato JSON ([properties.json](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/src/data/properties.json)) que simulan el output de un agente recolector web (Web Scraper).
+* **Componentes:**
+  * **Tarjetas Resumen ([SummaryCards.jsx](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/src/components/SummaryCards.jsx)):** Muestran métricas clave acumuladas de manera dinámica: total de propiedades activas, precio promedio de renta, precio promedio por metro cuadrado y el *Opportunity Score* más alto encontrado.
+  * **Gráfico de Distribución ([DistributionChart.jsx](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/src/components/DistributionChart.jsx)):** Grafica el precio promedio de las rentas agrupadas por zonas utilizando barras interactivas de `recharts`.
+  * **Tabla de Propiedades ([MarketGrid.jsx](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/src/components/MarketGrid.jsx)):** Lista detallada de propiedades que resalta las características y el *Opportunity Score* de cada una en formato tabular premium.
+* **Operación:** Permite visualizar de forma interactiva la salud del mercado en áreas clave como Santiago, N.L. También incluye un botón (Mock) para exportar reportes analíticos.
+
+### 2. Centro de Control de Agentes (`/agents`)
+Interfaz visual diseñada para auditar, encender y apagar los empleados de IA delegados de la agencia.
+* **Funcionamiento:** Administra el estado de simulación de tres agentes virtuales principales:
+  * **Hunter AE-1:** Scraper web y analista de mercado (encargado de alimentar `properties.json`).
+  * **Comms Lead-Bot:** Chatbot de WhatsApp y calificador de leads (espera de webhooks de Twilio).
+  * **Legal Drafter:** Generador automático de contratos PDF.
+* **Operación:**
+  * Cada tarjeta ([AgentCard.jsx](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/src/components/AgentCard.jsx)) permite cambiar el estado del agente (`offline` 🔴, `idle` 🟡, `working` 🟢) mediante el botón de encendido.
+  * Al encender un agente en modo `working` (ej. Hunter AE-1), este muestra subprocesos activos de monitoreo en tiempo real.
+  * **Terminal de Logs:** Simula la actividad integrada del sistema, registrando de manera cronológica los eventos realizados por los agentes en el backend virtual.
+
+---
+
+## 🔄 Flujo de Trabajo del Sistema (Data & Logic Flow)
+
+El flujo operativo estructurado del sistema sigue el siguiente ciclo conceptual:
+
+```mermaid
+graph TD
+    A[Scraper Externo / Hunter AE-1] -->|Extrae información real| B[src/data/properties.json]
+    B --> C[MarketIntel Page]
+    C -->|Distribuye Props| D[SummaryCards]
+    C -->|Distribuye Props| E[DistributionChart]
+    C -->|Distribuye Props| F[MarketGrid]
+    G[AgentsManager Page] -->|Controla Estado/Logs| H[AgentCard Components]
+    H -->|Modifica logs simulados| I[Consola de Logs Central]
+```
+
+1. **Recolección:** Un flujo agentico (simulado actualmente por `Hunter AE-1`) extrae la información de portales inmobiliarios y actualiza el archivo `properties.json`.
+2. **Consumo de Datos:** La interfaz web ([MarketIntel.jsx](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/src/pages/MarketIntel.jsx)) carga este JSON local de forma reactiva al iniciar.
+3. **Procesamiento de Métricas:** Se computan dinámicamente promedios de precios, rangos de área en m² y scores de oportunidad de inversión.
+4. **Visualización y Toma de Decisiones:** El director de la agencia visualiza la información y activa o desactiva agentes de seguimiento mediante el `/agents` dashboard según las anomalías detectadas en los datos de mercado.
+
+---
+
+## 🔜 Roadmap de Expansión
+1. **Desacople de Backend:** Integrar base de datos en la nube (Supabase/Firebase) y API Express.js para reemplazar `properties.json` local.
+2. **Materialización Real:** Conectar el botón de encendido de `Hunter AE-1` a un microservicio en NodeJS con Puppeteer.
+3. **Integración WhatsApp:** Conectar `Comms Lead-Bot` a un webhook activo para procesar mensajes entrantes reales de WhatsApp en tiempo real.
