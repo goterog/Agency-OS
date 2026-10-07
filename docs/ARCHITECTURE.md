@@ -12,17 +12,17 @@ El código está estructurado como una Single Page Application (SPA) modular bas
 * **`/src`**: Directorio principal del código fuente.
   * **`assets/`**: Recursos visuales internos de la aplicación.
   * **`components/`**: Componentes reutilizables y modulares libres de lógica de ruteo directa.
-    * [AgentCard.jsx](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/src/components/AgentCard.jsx): Tarjeta de control de estado simulado e interfaz de logs de cada agente.
-    * [DistributionChart.jsx](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/src/components/DistributionChart.jsx): Gráficos estadísticos e interactivos usando la librería **Recharts**.
-    * [MarketGrid.jsx](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/src/components/MarketGrid.jsx): Renderizador de tabla premium para el inventario de propiedades.
-    * [SummaryCards.jsx](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/src/components/SummaryCards.jsx): Panel superior de KPIs con cálculos dinámicos de mercado.
+    * [AgentCard.jsx](../src/components/AgentCard.jsx): Tarjeta de control de estado simulado e interfaz de logs de cada agente.
+    * [DistributionChart.jsx](../src/components/DistributionChart.jsx): Gráficos estadísticos e interactivos usando la librería **Recharts**.
+    * [MarketGrid.jsx](../src/components/MarketGrid.jsx): Renderizador de tabla premium para el inventario de propiedades.
+    * [SummaryCards.jsx](../src/components/SummaryCards.jsx): Panel superior de KPIs con cálculos dinámicos de mercado.
   * **`data/`**: Contiene la base de datos simulada en formato plano:
-    * [properties.json](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/src/data/properties.json): Dataset principal de propiedades extraídas.
+    * [properties.json](../src/data/properties.json): Dataset principal de propiedades extraídas.
   * **`layouts/`**: Estructura general de navegación.
-    * [MainLayout.jsx](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/src/layouts/MainLayout.jsx): Plantilla principal que encapsula el Sidebar persistente y define el contenedor de renderizado (`<Outlet />`).
+    * [MainLayout.jsx](../src/layouts/MainLayout.jsx): Plantilla principal que encapsula el Sidebar persistente y define el contenedor de renderizado (`<Outlet />`).
   * **`pages/`**: Páginas de entrada enlazadas por el enrutador.
-    * [MarketIntel.jsx](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/src/pages/MarketIntel.jsx): Página de inicio. Carga la información de mercado y distribuye los props a los componentes del dashboard.
-    * [AgentsManager.jsx](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/src/pages/AgentsManager.jsx): Panel de control de agentes y terminal de logs centralizada.
+    * [MarketIntel.jsx](../src/pages/MarketIntel.jsx): Página de inicio. Carga la información de mercado y distribuye los props a los componentes del dashboard.
+    * [AgentsManager.jsx](../src/pages/AgentsManager.jsx): Panel de control de agentes y terminal de logs centralizada.
   * **`App.jsx`**: Configuración de rutas usando **React Router DOM v7** y declaración de la estructura base.
   * **`main.jsx`**: Punto de entrada de React. Inicializa la app y carga los estilos globales.
   * **`index.css` & `App.css`**: Contienen el sistema de diseño visual (colores HSL, variables CSS globales, estilos de scrollbar y animaciones de entrada).

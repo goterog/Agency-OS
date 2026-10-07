@@ -27,11 +27,11 @@ Para garantizar la mantenibilidad y consistencia del proyecto, cada sesión de d
 
 ### 1. Actualización Exhaustiva del `README.md`
 Al finalizar las implementaciones de una sesión:
-- El agente **debe** actualizar el [README.md](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/README.md) agregando nuevos módulos, scripts de inicio, dependencias agregadas o flujos conceptuales creados.
+- El agente **debe** actualizar el [README.md](README.md) agregando nuevos módulos, scripts de inicio, dependencias agregadas o flujos conceptuales creados.
 
 ### 2. Revisión de Arquitectura
 - Evaluar si los cambios alteran el flujo de datos de la aplicación o agregan componentes clave.
-- De ser así, se debe actualizar [docs/ARCHITECTURE.md](file:///C:/Users/Guillermo%20Otero/.gemini/antigravity/worktrees/Agency-OS/update-docs-create-agent/docs/ARCHITECTURE.md) detallando la nueva arquitectura.
+- De ser así, se debe actualizar [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) detallando la nueva arquitectura.
 
 ### 3. Preservación del Idioma
 - Toda la documentación (`README.md`, `ARCHITECTURE.md`, `AGENT.md`) debe redactarse en **Español** para mantener coherencia con el idioma base del proyecto.
