@@ -19,29 +19,43 @@ const KpiCard = ({ title, value, valueClassName, icon: Icon, iconColor, iconBgCo
 );
 
 const SummaryCards = ({ properties = [] }) => {
-  const { totalListings, avgPrice, avgPriceM2, highOpportunityCount } = useMemo(() => {
+  const { totalListings, avgPrice, avgPriceM2, highOpportunityCount, isOnlySale } = useMemo(() => {
+    const len = properties.length;
+    const rentProps = properties.filter(p => (p.operation || 'Renta') === 'Renta');
+    const onlySale = len > 0 && rentProps.length === 0;
+    const priceTargetProps = onlySale ? properties : rentProps;
+
     let totalPrice = 0;
+    let totalPriceWithM2 = 0;
     let totalM2 = 0;
     let oppCount = 0;
-    const len = properties.length;
 
     for (let i = 0; i < len; i++) {
-      const p = properties[i];
-      totalPrice += p.price;
-      totalM2 += (p.area_m2 || 0);
-      if (p.opportunity_score > 85) {
+      if (properties[i].opportunity_score > 85) {
         oppCount++;
       }
     }
 
-    const calculatedAvgPrice = len > 0 ? Math.round(totalPrice / len) : 0;
-    const calculatedAvgPriceM2 = totalM2 > 0 ? Math.round(totalPrice / totalM2) : 0;
+    for (let i = 0; i < priceTargetProps.length; i++) {
+      const p = priceTargetProps[i];
+      const price = Number(p.price) || 0;
+      const area = Number(p.area_m2) || 0;
+      totalPrice += price;
+      if (area > 0) {
+        totalPriceWithM2 += price;
+        totalM2 += area;
+      }
+    }
+
+    const calculatedAvgPrice = priceTargetProps.length > 0 ? Math.round(totalPrice / priceTargetProps.length) : 0;
+    const calculatedAvgPriceM2 = totalM2 > 0 ? Math.round(totalPriceWithM2 / totalM2) : 0;
 
     return {
       totalListings: len,
       avgPrice: calculatedAvgPrice,
       avgPriceM2: calculatedAvgPriceM2,
-      highOpportunityCount: oppCount
+      highOpportunityCount: oppCount,
+      isOnlySale: onlySale
     };
   }, [properties]);
 
@@ -92,7 +106,7 @@ const SummaryCards = ({ properties = [] }) => {
       </KpiCard>
       
       <KpiCard
-        title="Precio Renta Promedio"
+        title={isOnlySale ? 'Precio Venta Promedio' : 'Precio Renta Promedio'}
         value={formatCurrency(avgPrice)}
         valueClassName="text-gradient"
         icon={DollarSign}

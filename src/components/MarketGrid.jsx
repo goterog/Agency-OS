@@ -1,5 +1,5 @@
 import React from 'react';
-import { MapPin, Bed, Bath, Maximize, Phone, ExternalLink, EyeOff, Eye } from 'lucide-react';
+import { MapPin, Bed, Bath, Maximize, Phone, ExternalLink, EyeOff, Eye, Handshake, Building2 } from 'lucide-react';
 
 const MarketGrid = ({ properties, discardedIds = [], onDiscard, showAll, setShowAll }) => {
   const limit = 9;
@@ -34,6 +34,8 @@ const MarketGrid = ({ properties, discardedIds = [], onDiscard, showAll, setShow
         {visibleProperties.map(property => {
           const isDiscarded = discardedIds.includes(property.id);
           const badgeClass = `badge badge-${property.type?.toLowerCase() || 'casa'}`;
+          const isDirect = property.seller_type === 'directo';
+          const isSale = property.operation === 'Venta';
           
           return (
             <div 
@@ -41,7 +43,11 @@ const MarketGrid = ({ properties, discardedIds = [], onDiscard, showAll, setShow
               className="property-card"
               style={{
                 opacity: isDiscarded ? 0.4 : 1,
-                border: isDiscarded ? '1px dashed rgba(239, 68, 68, 0.3)' : '1px solid var(--border-light)',
+                border: isDiscarded
+                  ? '1px dashed rgba(239, 68, 68, 0.3)'
+                  : isDirect
+                  ? '1px solid rgba(16, 185, 129, 0.3)'
+                  : '1px solid var(--border-light)',
                 backgroundColor: isDiscarded ? 'rgba(239, 68, 68, 0.02)' : 'rgba(255, 255, 255, 0.02)'
               }}
             >
@@ -49,13 +55,38 @@ const MarketGrid = ({ properties, discardedIds = [], onDiscard, showAll, setShow
                 {/* Header: Badges & Title */}
                 <div className="property-card-header">
                   <div style={{ display: 'flex', justifyContent: 'space-between', width: '100%', alignItems: 'center', gap: '0.5rem' }}>
-                    <div style={{ display: 'flex', gap: '0.35rem', flexWrap: 'wrap' }}>
+                    <div style={{ display: 'flex', gap: '0.35rem', flexWrap: 'wrap', alignItems: 'center' }}>
                       <span className={badgeClass}>
                         {property.type || 'Casa'}
                       </span>
-                      <span className={`badge ${property.status === 'available' ? 'badge-available' : 'badge-rented'}`}>
-                        {property.status === 'available' ? 'Disp.' : 'Rent.'}
-                      </span>
+                      {property.operation && (
+                        <span
+                          className="badge"
+                          style={{
+                            backgroundColor: isSale ? 'rgba(251, 191, 36, 0.15)' : 'rgba(59, 130, 246, 0.12)',
+                            color: isSale ? '#fbbf24' : '#93c5fd',
+                            border: isSale ? '1px solid rgba(251, 191, 36, 0.3)' : '1px solid rgba(59, 130, 246, 0.25)'
+                          }}
+                        >
+                          {property.operation}
+                        </span>
+                      )}
+                      {property.seller_type && (
+                        <span
+                          className="badge"
+                          style={{
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            gap: '0.2rem',
+                            backgroundColor: isDirect ? 'rgba(16, 185, 129, 0.16)' : 'rgba(156, 163, 175, 0.12)',
+                            color: isDirect ? '#34d399' : '#9ca3af',
+                            border: isDirect ? '1px solid rgba(16, 185, 129, 0.35)' : '1px solid rgba(156, 163, 175, 0.2)'
+                          }}
+                        >
+                          {isDirect ? <Handshake size={11} /> : <Building2 size={11} />}
+                          {isDirect ? 'Trato Directo' : 'Inmobiliaria'}
+                        </span>
+                      )}
                     </div>
                     
                     <span style={{ 
@@ -114,12 +145,19 @@ const MarketGrid = ({ properties, discardedIds = [], onDiscard, showAll, setShow
                 {/* Price section */}
                 <div className="property-card-price-section">
                   <div>
-                    <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>Renta mensual</span>
+                    <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>
+                      {isSale ? 'Precio de venta' : 'Renta mensual'}
+                    </span>
                     <p style={{ fontWeight: 'bold', fontSize: '1.25rem', color: 'var(--text-primary)', margin: 0 }}>
-                      ${property.price.toLocaleString('es-MX')} <span style={{ fontSize: '0.75rem', fontWeight: 'normal', color: 'var(--text-secondary)' }}>/mes</span>
+                      ${Number(property.price || 0).toLocaleString('es-MX')}{' '}
+                      <span style={{ fontSize: '0.75rem', fontWeight: 'normal', color: 'var(--text-secondary)' }}>
+                        {isSale ? 'MXN' : '/mes'}
+                      </span>
                     </p>
                   </div>
-                  <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>{property.source}</span>
+                  <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', fontWeight: '500' }}>
+                    {property.source}
+                  </span>
                 </div>
 
                 {/* Action buttons */}
@@ -165,4 +203,3 @@ const MarketGrid = ({ properties, discardedIds = [], onDiscard, showAll, setShow
 };
 
 export default MarketGrid;
-

@@ -11,6 +11,12 @@ node_modules
 dist
 dist-ssr
 *.local
+.env
+.env.*
+!.env.example
+server/.env
+server/.browser-profile
+server/facebook_cookies.json
 
 # Editor directories and files
 .vscode/*

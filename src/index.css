@@ -73,11 +73,13 @@ h1, h2, h3, h4, h5 {
 
 /* Layout Utilities */
 .dashboard-container {
-  display: grid;
-  grid-template-columns: 280px 1fr;
-  gap: 2rem;
-  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  padding: 1.25rem 2rem 2rem;
   width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
 }
 
 .main-content {
